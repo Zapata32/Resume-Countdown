@@ -7,10 +7,14 @@
     "ios": "2.2081"
   },
   "id": "jesus.countdown_resume",
-  "name": "Countdown Resume",
-  "version": "1.0.0",
+  "name": "Resume Countdown",
+  "version": "v1.0.0",
   "developer": "Zapata32",
   "description": "Never get caught off guard again! This mod adds a fully customizable countdown timer whenever you resume a level from the pause menu, giving you a brief moment to get your fingers ready.",
+  "links": {
+    "source": "https://github.com/Zapata32/Resume-Countdown",
+    "community": "https://discord.gg/p8dMEQy9D5"
+  },
   "resources": {
     "files": [
       "resources/default_tick.ogg",
